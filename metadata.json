@@ -1,0 +1,11 @@
+{
+  "name": "japan Study ",
+  "description": "Collaborative study rooms with shared notes, flashcards, focus timer, real-time chat, and voice/video calling.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
